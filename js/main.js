@@ -2,11 +2,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Header scroll effect
   const header = document.getElementById('masthead');
-  let lastScroll = 0;
   window.addEventListener('scroll', () => {
-    const scrollY = window.scrollY;
-    header.classList.toggle('scrolled', scrollY > 50);
-    lastScroll = scrollY;
+    header.classList.toggle('scrolled', window.scrollY > 50);
   });
 
   // Mobile menu toggle
@@ -47,7 +44,6 @@ document.addEventListener('DOMContentLoaded', () => {
       const detail = item.querySelector('.timeline-detail');
       const isOpen = btn.getAttribute('aria-expanded') === 'true';
 
-      // Close all others
       document.querySelectorAll('.timeline-item').forEach(other => {
         if (other !== item) {
           other.querySelector('.timeline-header').setAttribute('aria-expanded', 'false');
@@ -56,7 +52,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       });
 
-      // Toggle current
       btn.setAttribute('aria-expanded', !isOpen);
       detail.classList.toggle('open', !isOpen);
       item.classList.toggle('active', !isOpen);
@@ -80,7 +75,6 @@ document.addEventListener('DOMContentLoaded', () => {
       const item = btn.closest('.faq-item');
       const isOpen = btn.getAttribute('aria-expanded') === 'true';
 
-      // Close all others
       document.querySelectorAll('.faq-item').forEach(other => {
         if (other !== item) {
           other.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
@@ -88,7 +82,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       });
 
-      // Toggle current
       btn.setAttribute('aria-expanded', !isOpen);
       item.classList.toggle('open', !isOpen);
     });
@@ -104,17 +97,14 @@ document.addEventListener('DOMContentLoaded', () => {
   function loadChecklist() {
     const saved = JSON.parse(localStorage.getItem(CHECKLIST_KEY) || '{}');
     checkboxes.forEach(cb => {
-      const id = cb.dataset.check;
-      cb.checked = !!saved[id];
+      cb.checked = !!saved[cb.dataset.check];
     });
     updateProgress();
   }
 
   function saveChecklist() {
     const state = {};
-    checkboxes.forEach(cb => {
-      state[cb.dataset.check] = cb.checked;
-    });
+    checkboxes.forEach(cb => { state[cb.dataset.check] = cb.checked; });
     localStorage.setItem(CHECKLIST_KEY, JSON.stringify(state));
   }
 
@@ -127,10 +117,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   checkboxes.forEach(cb => {
-    cb.addEventListener('change', () => {
-      saveChecklist();
-      updateProgress();
-    });
+    cb.addEventListener('change', () => { saveChecklist(); updateProgress(); });
   });
 
   if (resetBtn) {
@@ -142,6 +129,45 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   loadChecklist();
+
+  // Copy prompt to clipboard
+  document.querySelectorAll('.copy-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const promptKey = btn.dataset.prompt;
+      const promptBlock = btn.closest('.prompt-block');
+      const codeEl = promptBlock.querySelector('code');
+      const text = codeEl.textContent;
+
+      navigator.clipboard.writeText(text).then(() => {
+        const origText = btn.textContent;
+        const lang = localStorage.getItem('wp-sop-lang') || 'zh';
+        btn.textContent = lang === 'zh' ? '已複製' : 'Copied';
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.textContent = origText;
+          btn.classList.remove('copied');
+        }, 2000);
+      }).catch(() => {
+        // Fallback for older browsers
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        document.execCommand('copy');
+        document.body.removeChild(textarea);
+        const origText = btn.textContent;
+        const lang = localStorage.getItem('wp-sop-lang') || 'zh';
+        btn.textContent = lang === 'zh' ? '已複製' : 'Copied';
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.textContent = origText;
+          btn.classList.remove('copied');
+        }, 2000);
+      });
+    });
+  });
 
   // Scroll animation (intersection observer)
   const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
