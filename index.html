@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WordPress 全端開發 SOP</title>
+  <meta name="description" content="WordPress 全端開發標準作業流程 — 七大階段從探索到交付">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Noto+Sans+HK:wght@400;500;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="masthead" class="site-header">
+    <div class="header-inner">
+      <a href="#" class="site-brand">
+        <span class="brand-text">WP<span class="brand-accent">SOP</span></span>
+      </a>
+      <nav class="header-nav" id="headerNav">
+        <ul class="nav-menu">
+          <li><a href="#overview" data-i18n="nav_overview">流程概覽</a></li>
+          <li><a href="#timeline" data-i18n="nav_timeline">七大階段</a></li>
+          <li><a href="#techstack" data-i18n="nav_techstack">技術架構</a></li>
+          <li><a href="#codestyle" data-i18n="nav_codestyle">編碼風格</a></li>
+          <li><a href="#faq" data-i18n="nav_faq">常見問題</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="zh">繁體中文</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+          <span class="toggle-bar"></span>
+          <span class="toggle-bar"></span>
+          <span class="toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay">
+    <nav class="mobile-nav">
+      <ul>
+        <li><a href="#overview" data-i18n="nav_overview">流程概覽</a></li>
+        <li><a href="#timeline" data-i18n="nav_timeline">七大階段</a></li>
+        <li><a href="#techstack" data-i18n="nav_techstack">技術架構</a></li>
+        <li><a href="#codestyle" data-i18n="nav_codestyle">編碼風格</a></li>
+        <li><a href="#faq" data-i18n="nav_faq">常見問題</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-label" data-i18n="hero_label">STANDARD OPERATING PROCEDURE</p>
+      <h1 class="hero-title" data-i18n="hero_title">WordPress 全端開發 SOP</h1>
+      <p class="hero-subtitle" data-i18n="hero_subtitle">七大階段從探索到交付，以 Kadence 主題與 Gutenberg 區塊為核心的完整開發流程</p>
+      <div class="hero-actions">
+        <a href="#overview" class="btn btn-primary" data-i18n="hero_cta_overview">流程概覽</a>
+        <a href="#timeline" class="btn btn-outline" data-i18n="hero_cta_timeline">七大階段</a>
+      </div>
+    </div>
+    <div class="hero-separator">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,30 1440,60 L1440,120 L0,120 Z" fill="var(--color-bg)"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section class="section" id="overview">
+    <div class="container">
+      <p class="section-label" data-i18n="overview_label">OVERVIEW</p>
+      <h2 class="section-title" data-i18n="overview_title">七大階段概覽</h2>
+      <p class="section-desc" data-i18n="overview_desc">每個階段都有明確的交付物和目標，確保專案品質與進度可控</p>
+      <div class="overview-grid">
+        <div class="overview-card">
+          <div class="card-number">01</div>
+          <div class="card-icon">🔍</div>
+          <h3 data-i18n="phase1_name">探索與策略</h3>
+          <p data-i18n="phase1_brief">分析競爭對手、定義架構與風格</p>
+        </div>
+        <div class="overview-card">
+          <div class="card-number">02</div>
+          <div class="card-icon">📐</div>
+          <h3 data-i18n="phase2_name">規劃與架構</h3>
+          <p data-i18n="phase2_brief">建立專案時程、生成詳細網站地圖</p>
+        </div>
+        <div class="overview-card">
+          <div class="card-number">03</div>
+          <div class="card-icon">🎨</div>
+          <h3 data-i18n="phase3_name">視覺與技術</h3>
+          <p data-i18n="phase3_brief">互動線框圖、風格指南、插件選型</p>
+        </div>
+        <div class="overview-card">
+          <div class="card-number">04</div>
+          <div class="card-icon">✍️</div>
+          <h3 data-i18n="phase4_name">內容策略</h3>
+          <p data-i18n="phase4_brief">內容問卷設計、SEO 關鍵字規劃</p>
+        </div>
+        <div class="overview-card">
+          <div class="card-number">05</div>
+          <div class="card-icon">⚙️</div>
+          <h3 data-i18n="phase5_name">開發實作</h3>
+          <p data-i18n="phase5_brief">Kadence 區塊結構、頁面佈局開發</p>
+        </div>
+        <div class="overview-card">
+          <div class="card-number">06</div>
+          <div class="card-icon">✅</div>
+          <h3 data-i18n="phase6_name">審查與 QA</h3>
+          <p data-i18n="phase6_brief">批次審查、RWD 測試、效能安全檢查</p>
+        </div>
+        <div class="overview-card">
+          <div class="card-number">07</div>
+          <div class="card-icon">🚀</div>
+          <h3 data-i18n="phase7_name">交付上線</h3>
+          <p data-i18n="phase7_brief">雙語使用手冊、交付郵件範本</p>
+        </div>
+      </div>
+    </div>
+    <div class="section-separator">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path d="M0,40 C480,80 960,0 1440,40 L1440,80 L0,80 Z" fill="var(--color-bg-alt)"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="section section-alt" id="timeline">
+    <div class="container">
+      <p class="section-label" data-i18n="timeline_label">PHASES</p>
+      <h2 class="section-title" data-i18n="timeline_title">七大階段詳解</h2>
+      <p class="section-desc" data-i18n="timeline_desc">點擊任一階段查看詳細內容與交付物</p>
+
+      <div class="timeline">
+        <!-- Phase 1 -->
+        <div class="timeline-item" data-phase="1">
+          <div class="timeline-marker">
+            <span class="marker-number">01</span>
+          </div>
+          <div class="timeline-content">
+            <button class="timeline-header" aria-expanded="false">
+              <div class="timeline-header-text">
+                <span class="timeline-phase" data-i18n="phase1_label">第一階段</span>
+                <h3 data-i18n="phase1_name">探索與策略</h3>
+                <p class="timeline-brief" data-i18n="phase1_tagline">Discovery & Strategy</p>
+              </div>
+              <span class="timeline-toggle">+</span>
+            </button>
+            <div class="timeline-detail">
+              <div class="detail-grid">
+                <div class="detail-col">
+                  <h4 data-i18n="phase1_tasks_title">主要任務</h4>
+                  <ul>
+                    <li data-i18n="phase1_task1">將 AI 初始化為 WordPress 開發者及 UI/UX 設計師</li>
+                    <li data-i18n="phase1_task2">分析競爭對手及參考網站</li>
+                    <li data-i18n="phase1_task3">定義初始架構與風格（Context 1）</li>
+                  </ul>
+                </div>
+                <div class="detail-col">
+                  <h4 data-i18n="phase1_deliverable_title">交付物</h4>
+                  <ul>
+                    <li data-i18n="phase1_deliverable1">競爭分析報告</li>
+                    <li data-i18n="phase1_deliverable2">初始架構文件</li>
+                    <li data-i18n="phase1_deliverable3">Context 1 文件（客戶檔案、品牌風格）</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phase 2 -->
+        <div class="timeline-item" data-phase="2">
+          <div class="timeline-marker">
+            <span class="marker-number">02</span>
+          </div>
+          <div class="timeline-content">
+            <button class="timeline-header" aria-expanded="false">
+              <div class="timeline-header-text">
+                <span class="timeline-phase" data-i18n="phase2_label">第二階段</span>
+                <h3 data-i18n="phase2_name">規劃與架構</h3>
+                <p class="timeline-brief" data-i18n="phase2_tagline">Planning & Architecture</p>
+              </div>
+              <span class="timeline-toggle">+</span>
+            </button>
+            <div class="timeline-detail">
+              <div class="detail-grid">
+                <div class="detail-col">
+                  <h4 data-i18n="phase2_tasks_title">主要任務</h4>
+                  <ul>
+                    <li data-i18n="phase2_task1">建立專案時程</li>
+                    <li data-i18n="phase2_task2">生成詳細網站地圖（含 URL slugs）</li>
+                    <li data-i18n="phase2_task3">更新 Context 2 文件</li>
+                  </ul>
+                </div>
+                <div class="detail-col">
+                  <h4 data-i18n="phase2_deliverable_title">交付物</h4>
+                  <ul>
+                    <li data-i18n="phase2_deliverable1">專案時程表</li>
+                    <li data-i18n="phase2_deliverable2">詳細網站地圖</li>
+                    <li data-i18n="phase2_deliverable3">Context 2 文件（網站地圖、技術架構、配色方案）</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phase 3 -->
+        <div class="timeline-item" data-phase="3">
+          <div class="timeline-marker">
+            <span class="marker-number">03</span>
+          </div>
+          <div class="timeline-content">
+            <button class="timeline-header" aria-expanded="false">
+              <div class="timeline-header-text">
+                <span class="timeline-phase" data-i18n="phase3_label">第三階段</span>
+                <h3 data-i18n="phase3_name">視覺與技術</h3>
+                <p class="timeline-brief" data-i18n="phase3_tagline">Visual & Tech</p>
+              </div>
+              <span class="timeline-toggle">+</span>
+            </button>
+            <div class="timeline-detail">
+              <div class="detail-grid">
+                <div class="detail-col">
+                  <h4 data-i18n="phase3_tasks_title">主要任務</h4>
+                  <ul>
+                    <li data-i18n="phase3_task1">建立互動線框圖（HTML/Tailwind）</li>
+                    <li data-i18n="phase3_task2">建立風格指南（顏色、字體、按鈕）</li>
+                    <li data-i18n="phase3_task3">選擇插件組合（Context 3）</li>
+                  </ul>
+                </div>
+                <div class="detail-col">
+                  <h4 data-i18n="phase3_deliverable_title">交付物</h4>
+                  <ul>
+                    <li data-i18n="phase3_deliverable1">互動線框圖</li>
+                    <li data-i18n="phase3_deliverable2">風格指南文件</li>
+                    <li data-i18n="phase3_deliverable3">插件選型報告</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phase 4 -->
+        <div class="timeline-item" data-phase="4">
+          <div class="timeline-marker">
+            <span class="marker-number">04</span>
+          </div>
+          <div class="timeline-content">
+            <button class="timeline-header" aria-expanded="false">
+              <div class="timeline-header-text">
+                <span class="timeline-phase" data-i18n="phase4_label">第四階段</span>
+                <h3 data-i18n="phase4_name">內容策略</h3>
+                <p class="timeline-brief" data-i18n="phase4_tagline">Content Strategy</p>
+              </div>
+              <span class="timeline-toggle">+</span>
+            </button>
+            <div class="timeline-detail">
+              <div class="detail-grid">
+                <div class="detail-col">
+                  <h4 data-i18n="phase4_tasks_title">主要任務</h4>
+                  <ul>
+                    <li data-i18n="phase4_task1">設計內容訪談問卷</li>
+                    <li data-i18n="phase4_task2">規劃每頁 SEO 關鍵字策略</li>
+                    <li data-i18n="phase4_task3">撰寫 Meta 標題與描述</li>
+                  </ul>
+                </div>
+                <div class="detail-col">
+                  <h4 data-i18n="phase4_deliverable_title">交付物</h4>
+                  <ul>
+                    <li data-i18n="phase4_deliverable1">內容問卷</li>
+                    <li data-i18n="phase4_deliverable2">SEO 關鍵字地圖</li>
+                    <li data-i18n="phase4_deliverable3">Meta 標題與描述文件</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phase 5 -->
+        <div class="timeline-item" data-phase="5">
+          <div class="timeline-marker">
+            <span class="marker-number">05</span>
+          </div>
+          <div class="timeline-content">
+            <button class="timeline-header" aria-expanded="false">
+              <div class="timeline-header-text">
+                <span class="timeline-phase" data-i18n="phase5_label">第五階段</span>
+                <h3 data-i18n="phase5_name">開發實作</h3>
+                <p class="timeline-brief" data-i18n="phase5_tagline">Development</p>
+              </div>
+              <span class="timeline-toggle">+</span>
+            </button>
+            <div class="timeline-detail">
+              <div class="detail-grid">
+                <div class="detail-col">
+                  <h4 data-i18n="phase5_tasks_title">主要任務</h4>
+                  <ul>
+                    <li data-i18n="phase5_task1">生成 Kadence 區塊結構指南</li>
+                    <li data-i18n="phase5_task2">使用區塊規格建立頁面佈局</li>
+                    <li data-i18n="phase5_task3">撰寫與審查文案</li>
+                  </ul>
+                </div>
+                <div class="detail-col">
+                  <h4 data-i18n="phase5_deliverable_title">交付物</h4>
+                  <ul>
+                    <li data-i18n="phase5_deliverable1">區塊結構指南</li>
+                    <li data-i18n="phase5_deliverable2">完整頁面佈局</li>
+                    <li data-i18n="phase5_deliverable3">審查通過的文案</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phase 6 -->
+        <div class="timeline-item" data-phase="6">
+          <div class="timeline-marker">
+            <span class="marker-number">06</span>
+          </div>
+          <div class="timeline-content">
+            <button class="timeline-header" aria-expanded="false">
+              <div class="timeline-header-text">
+                <span class="timeline-phase" data-i18n="phase6_label">第六階段</span>
+                <h3 data-i18n="phase6_name">審查與 QA</h3>
+                <p class="timeline-brief" data-i18n="phase6_tagline">Review & QA</p>
+              </div>
+              <span class="timeline-toggle">+</span>
+            </button>
+            <div class="timeline-detail">
+              <div class="detail-grid">
+                <div class="detail-col">
+                  <h4 data-i18n="phase6_tasks_title">主要任務</h4>
+                  <ul>
+                    <li data-i18n="phase6_task1">批次審查模式：收集所有回饋後再彙總</li>
+                    <li data-i18n="phase6_task2">起飛前檢查：RWD、表單、效能、安全性</li>
+                  </ul>
+                </div>
+                <div class="detail-col">
+                  <h4 data-i18n="phase6_deliverable_title">交付物</h4>
+                  <ul>
+                    <li data-i18n="phase6_deliverable1">審查回饋彙總</li>
+                    <li data-i18n="phase6_deliverable2">起飛前檢查報告</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phase 7 -->
+        <div class="timeline-item" data-phase="7">
+          <div class="timeline-marker">
+            <span class="marker-number">07</span>
+          </div>
+          <div class="timeline-content">
+            <button class="timeline-header" aria-expanded="false">
+              <div class="timeline-header-text">
+                <span class="timeline-phase" data-i18n="phase7_label">第七階段</span>
+                <h3 data-i18n="phase7_name">交付上線</h3>
+                <p class="timeline-brief" data-i18n="phase7_tagline">Handover</p>
+              </div>
+              <span class="timeline-toggle">+</span>
+            </button>
+            <div class="timeline-detail">
+              <div class="detail-grid">
+                <div class="detail-col">
+                  <h4 data-i18n="phase7_tasks_title">主要任務</h4>
+                  <ul>
+                    <li data-i18n="phase7_task1">建立雙語使用手冊（英文介面、繁體中文內容）</li>
+                    <li data-i18n="phase7_task2">準備交付郵件範本</li>
+                  </ul>
+                </div>
+                <div class="detail-col">
+                  <h4 data-i18n="phase7_deliverable_title">交付物</h4>
+                  <ul>
+                    <li data-i18n="phase7_deliverable1">雙語使用手冊</li>
+                    <li data-i18n="phase7_deliverable2">交付郵件範本</li>
+                    <li data-i18n="phase7_deliverable3">客戶憑證安全文件</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack -->
+  <section class="section" id="techstack">
+    <div class="container">
+      <p class="section-label" data-i18n="techstack_label">TECH STACK</p>
+      <h2 class="section-title" data-i18n="techstack_title">技術架構</h2>
+      <p class="section-desc" data-i18n="techstack_desc">以 WordPress 為核心，搭配現代化工具鏈</p>
+      <div class="tech-grid">
+        <div class="tech-card">
+          <div class="tech-icon">🌐</div>
+          <h3>WordPress</h3>
+          <p data-i18n="tech_wp_desc">全球最廣泛使用的 CMS，靈活且強大的內容管理系統</p>
+        </div>
+        <div class="tech-card">
+          <div class="tech-icon">🎨</div>
+          <h3>Kadence</h3>
+          <p data-i18n="tech_kadence_desc">輕量高效能的 WordPress 主題，完美整合 Gutenberg 區塊編輯器</p>
+        </div>
+        <div class="tech-card">
+          <div class="tech-icon">🧱</div>
+          <h3>Gutenberg</h3>
+          <p data-i18n="tech_gutenberg_desc">WordPress 內建區塊編輯器，支援自訂區塊開發</p>
+        </div>
+        <div class="tech-card">
+          <div class="tech-icon">🐳</div>
+          <h3>Docker</h3>
+          <p data-i18n="tech_docker_desc">容器化本地開發環境，確保環境一致性</p>
+        </div>
+        <div class="tech-card">
+          <div class="tech-icon">⚡</div>
+          <h3>WP-CLI</h3>
+          <p data-i18n="tech_wpcli_desc">WordPress 命令列工具，提升開發與維運效率</p>
+        </div>
+        <div class="tech-card">
+          <div class="tech-icon">📦</div>
+          <h3>npm / Webpack</h3>
+          <p data-i18n="tech_npm_desc">JavaScript 建構工具，處理 ES6+ 編譯與資源打包</p>
+        </div>
+      </div>
+    </div>
+    <div class="section-separator">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path d="M0,40 C480,80 960,0 1440,40 L1440,80 L0,80 Z" fill="var(--color-bg-alt)"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Code Style -->
+  <section class="section section-alt" id="codestyle">
+    <div class="container">
+      <p class="section-label" data-i18n="codestyle_label">CODE STYLE</p>
+      <h2 class="section-title" data-i18n="codestyle_title">編碼風格</h2>
+      <p class="section-desc" data-i18n="codestyle_desc">遵循 WordPress 編碼標準，確保程式碼品質與一致性</p>
+
+      <div class="code-tabs">
+        <div class="tab-buttons">
+          <button class="tab-btn active" data-tab="php">PHP</button>
+          <button class="tab-btn" data-tab="js">JavaScript</button>
+          <button class="tab-btn" data-tab="css">CSS</button>
+        </div>
+
+        <!-- PHP Tab -->
+        <div class="tab-panel active" id="tab-php">
+          <div class="code-rules">
+            <div class="rule-item">
+              <span class="rule-icon">📌</span>
+              <div>
+                <strong data-i18n="php_rule1_title">命名規範</strong>
+                <p data-i18n="php_rule1_desc">所有函式使用 snake_case，並以 <code>manfaton_</code> 為前綴。類別使用 PascalCase。</p>
+              </div>
+            </div>
+            <div class="rule-item">
+              <span class="rule-icon">🔒</span>
+              <div>
+                <strong data-i18n="php_rule2_title">安全輸出</strong>
+                <p data-i18n="php_rule2_desc">始終使用 <code>esc_html()</code>、<code>esc_attr()</code>、<code>esc_url()</code> 進行輸出轉義。</p>
+              </div>
+            </div>
+            <div class="rule-item">
+              <span class="rule-icon">🧹</span>
+              <div>
+                <strong data-i18n="php_rule3_title">輸入清理</strong>
+                <p data-i18n="php_rule3_desc">使用 <code>sanitize_text_field()</code>、<code>absint()</code> 清理所有使用者輸入。</p>
+              </div>
+            </div>
+            <div class="rule-item">
+              <span class="rule-icon">🔐</span>
+              <div>
+                <strong data-i18n="php_rule4_title">權限檢查</strong>
+                <p data-i18n="php_rule4_desc">操作前檢查使用者權限：<code>current_user_can('edit_posts')</code></p>
+              </div>
+            </div>
+          </div>
+          <pre class="code-block"><code><?php
+// 函式命名：manfaton_ 前綴 + snake_case
+function manfaton_get_hero_content( $post_id ) {
+    // 權限檢查
+    if ( ! current_user_can( 'edit_posts' ) ) {
+        wp_die( 'Unauthorized access' );
+    }
+
+    $title = get_the_title( $post_id );
+    // 安全輸出
+    echo esc_html( $title );
+}</code></pre>
+        </div>
+
+        <!-- JS Tab -->
+        <div class="tab-panel" id="tab-js">
+          <div class="code-rules">
+            <div class="rule-item">
+              <span class="rule-icon">⚡</span>
+              <div>
+                <strong data-i18n="js_rule1_title">ES6+ 語法</strong>
+                <p data-i18n="js_rule1_desc">使用現代 JavaScript 語法，優先使用 functional components 與 hooks。</p>
+              </div>
+            </div>
+            <div class="rule-item">
+              <span class="rule-icon">📦</span>
+              <div>
+                <strong data-i18n="js_rule2_title">元件命名</strong>
+                <p data-i18n="js_rule2_desc">元件使用 PascalCase，檔案名稱與元件對應：<code>MyComponent.jsx</code></p>
+              </div>
+            </div>
+            <div class="rule-item">
+              <span class="rule-icon">🌍</span>
+              <div>
+                <strong data-i18n="js_rule3_title">國際化</strong>
+                <p data-i18n="js_rule3_desc">使用 <code>@wordpress/i18n</code> 處理可翻譯字串。</p>
+              </div>
+            </div>
+            <div class="rule-item">
+              <span class="rule-icon">📥</span>
+              <div>
+                <strong data-i18n="js_rule4_title">引入順序</strong>
+                <p data-i18n="js_rule4_desc">WordPress 套件 → 第三方套件 → 本地模組 → 樣式檔案</p>
+              </div>
+            </div>
+          </div>
+          <pre class="code-block"><code>// 引入順序：WordPress → 外部 → 本地
+import { useBlockProps } from '@wordpress/block-editor';
+import { useState } from '@wordpress/element';
+import classnames from 'classnames';
+import './editor.scss';
+
+// Functional component + hooks
+const MyComponent = ({ title }) => {
+  const [isActive, setIsActive] = useState(false);
+  return &lt;div className={classnames({ active: isActive })}&gt;
+    {title}
+  &lt;/div&gt;;
+};</code></pre>
+        </div>
+
+        <!-- CSS Tab -->
+        <div class="tab-panel" id="tab-css">
+          <div class="code-rules">
+            <div class="rule-item">
+              <span class="rule-icon">🎯</span>
+              <div>
+                <strong data-i18n="css_rule1_title">BEM 命名</strong>
+                <p data-i18n="css_rule1_desc">自訂 CSS 使用 BEM 命名法：<code>.block__element--modifier</code></p>
+              </div>
+            </div>
+            <div class="rule-item">
+              <span class="rule-icon">📱</span>
+              <div>
+                <strong data-i18n="css_rule2_title">Mobile-First</strong>
+                <p data-i18n="css_rule2_desc">優先撰寫手機版樣式，再以 <code>min-width</code> 媒體查詢擴展至桌面版。</p>
+              </div>
+            </div>
+            <div class="rule-item">
+              <span class="rule-icon">🎨</span>
+              <div>
+                <strong data-i18n="css_rule3_title">設計令牌</strong>
+                <p data-i18n="css_rule3_desc">優先使用 Kadence 設計令牌與 CSS 自訂屬性處理主題色彩。</p>
+              </div>
+            </div>
+          </div>
+          <pre class="code-block"><code>/* BEM 命名 + Mobile-First */
+.hero__title--accent {
+  color: var(--global-palette1);
+  font-size: clamp(1.5rem, 4vw, 3rem);
+}
+
+@media (min-width: 768px) {
+  .hero__title--accent {
+    font-size: clamp(2rem, 5vw, 4rem);
+  }
+}</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Context Management -->
+  <section class="section" id="context">
+    <div class="container">
+      <p class="section-label" data-i18n="context_label">CONTEXT MANAGEMENT</p>
+      <h2 class="section-title" data-i18n="context_title">情境管理</h2>
+      <p class="section-desc" data-i18n="context_desc">在專案各階段維護三份情境文件，確保 AI 與團隊保持一致</p>
+
+      <div class="context-grid">
+        <div class="context-card context-early">
+          <div class="context-phase" data-i18n="context1_phase">早期階段</div>
+          <h3>Context 1</h3>
+          <ul>
+            <li data-i18n="context1_item1">客戶檔案與品牌風格</li>
+            <li data-i18n="context1_item2">初始架構設計</li>
+            <li data-i18n="context1_item3">競爭分析摘要</li>
+          </ul>
+        </div>
+        <div class="context-card context-mid">
+          <div class="context-phase" data-i18n="context2_phase">中期階段</div>
+          <h3>Context 2</h3>
+          <ul>
+            <li data-i18n="context2_item1">網站地圖與 URL 結構</li>
+            <li data-i18n="context2_item2">技術架構與配色方案</li>
+            <li data-i18n="context2_item3">插件選型與設定</li>
+          </ul>
+        </div>
+        <div class="context-card context-late">
+          <div class="context-phase" data-i18n="context3_phase">後期階段</div>
+          <h3>Context 3</h3>
+          <ul>
+            <li data-i18n="context3_item1">最終規格與設定</li>
+            <li data-i18n="context3_item2">已安裝插件清單</li>
+            <li data-i18n="context3_item3">部署配置與憑證</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="section-separator">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path d="M0,40 C480,80 960,0 1440,40 L1440,80 L0,80 Z" fill="var(--color-bg-alt)"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Deployment Checklist -->
+  <section class="section section-alt" id="checklist">
+    <div class="container">
+      <p class="section-label" data-i18n="checklist_label">DEPLOYMENT</p>
+      <h2 class="section-title" data-i18n="checklist_title">部署清單</h2>
+      <p class="section-desc" data-i18n="checklist_desc">上線前的必備檢查項目，勾選後會自動儲存</p>
+
+      <div class="checklist-container">
+        <div class="checklist-progress">
+          <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+          <span class="progress-text" id="progressText">0 / 10</span>
+        </div>
+        <div class="checklist-items">
+          <label class="checklist-item">
+            <input type="checkbox" data-check="1">
+            <span class="checkmark"></span>
+            <span data-i18n="check1">所有圖片已優化（WebP 格式）</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" data-check="2">
+            <span class="checkmark"></span>
+            <span data-i18n="check2">快取插件已設定</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" data-check="3">
+            <span class="checkmark"></span>
+            <span data-i18n="check3">SSL 憑證已啟用</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" data-check="4">
+            <span class="checkmark"></span>
+            <span data-i18n="check4">登入網址已自訂（安全性）</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" data-check="5">
+            <span class="checkmark"></span>
+            <span data-i18n="check5">表單已測試並能接收郵件</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" data-check="6">
+            <span class="checkmark"></span>
+            <span data-i18n="check6">404 頁面已設計</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" data-check="7">
+            <span class="checkmark"></span>
+            <span data-i18n="check7">響應式設計已於所有斷點測試</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" data-check="8">
+            <span class="checkmark"></span>
+            <span data-i18n="check8">SEO Meta 標籤已完整</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" data-check="9">
+            <span class="checkmark"></span>
+            <span data-i18n="check9">備份系統已設定</span>
+          </label>
+          <label class="checklist-item">
+            <input type="checkbox" data-check="10">
+            <span class="checkmark"></span>
+            <span data-i18n="check10">客戶憑證已安全記錄</span>
+          </label>
+        </div>
+        <button class="btn btn-secondary btn-reset" id="checklistReset" data-i18n="checklist_reset">重設清單</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prompt Template -->
+  <section class="section" id="prompt">
+    <div class="container">
+      <p class="section-label" data-i18n="prompt_label">PROMPT TEMPLATE</p>
+      <h2 class="section-title" data-i18n="prompt_title">AI 提示範本</h2>
+      <p class="section-desc" data-i18n="prompt_desc">與 AI 協作時，使用此結構化範本確保溝通效率</p>
+
+      <div class="prompt-container">
+        <div class="prompt-template">
+          <div class="prompt-line"><span class="prompt-key">Role:</span> <span class="prompt-value" data-i18n="prompt_role">定義 AI 角色</span></div>
+          <div class="prompt-line"><span class="prompt-key">Context:</span> <span class="prompt-value" data-i18n="prompt_context">引用相關情境文件</span></div>
+          <div class="prompt-line"><span class="prompt-key">Task:</span> <span class="prompt-value" data-i18n="prompt_task">具體交付項目</span></div>
+          <div class="prompt-line"><span class="prompt-key">Format:</span> <span class="prompt-value" data-i18n="prompt_format">預期輸出結構</span></div>
+          <div class="prompt-line"><span class="prompt-key">Constraints:</span> <span class="prompt-value" data-i18n="prompt_constraints">技術或商業限制</span></div>
+        </div>
+
+        <div class="prompt-example">
+          <h4 data-i18n="prompt_example_title">範例</h4>
+          <pre class="code-block"><code>Role: 資深 WordPress 開發者
+Context: 參閱 Context 2 了解網站地圖與技術架構
+Task: 為 Kadence 設計首頁區塊結構
+Format: 逐區段列出區塊類型與設定
+Constraints: 必須包含主圖、服務網格、客戶評價、行動呼籲</code></pre>
+        </div>
+      </div>
+    </div>
+    <div class="section-separator">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+        <path d="M0,40 C480,80 960,0 1440,40 L1440,80 L0,80 Z" fill="var(--color-bg-alt)"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <p class="section-label">FAQ</p>
+      <h2 class="section-title" data-i18n="faq_title">常見問題</h2>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span data-i18n="faq_q1">什麼是 WordPress 全端開發 SOP？</span>
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            <p data-i18n="faq_a1">這是一套以 AI 輔助的 WordPress 全端開發標準作業流程，涵蓋從探索策略到交付上線的七大階段。以 Kadence 主題和 Gutenberg 區塊編輯器為核心技術棧。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span data-i18n="faq_q2">這個 SOP 適合什麼類型的專案？</span>
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            <p data-i18n="faq_a2">適用於企業形象網站、電子商務網站、部落格等各類 WordPress 網站開發專案。特別適合需要 AI 輔助開發流程的團隊。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span data-i18n="faq_q3">為什麼選擇 Kadence 主題？</span>
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            <p data-i18n="faq_a3">Kadence 是輕量高效能的 WordPress 主題，完美整合 Gutenberg 區塊編輯器，提供豐富的自訂選項和優異的載入速度。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span data-i18n="faq_q4">AI 在開發流程中扮演什麼角色？</span>
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            <p data-i18n="faq_a4">AI 擔任資深專案經理和技術助理的角色，協助分析需求、生成架構、撰寫程式碼、審查品質，並在各階段維護情境文件以確保一致性。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span data-i18n="faq_q5">三份情境文件需要手動更新嗎？</span>
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            <p data-i18n="faq_a5">是的，每完成一個階段後應更新對應的情境文件。這是確保 AI 與團隊保持同步的關鍵機制，建議在每次階段結束時花 10-15 分鐘更新。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text">WP<span class="brand-accent">SOP</span></span>
+        <p data-i18n="footer_desc">WordPress 全端開發標準作業流程</p>
+      </div>
+      <div class="footer-nav">
+        <a href="#overview" data-i18n="nav_overview">流程概覽</a>
+        <a href="#timeline" data-i18n="nav_timeline">七大階段</a>
+        <a href="#techstack" data-i18n="nav_techstack">技術架構</a>
+        <a href="#codestyle" data-i18n="nav_codestyle">編碼風格</a>
+        <a href="#faq" data-i18n="nav_faq">常見問題</a>
+      </div>
+      <div class="footer-copy">
+        <p>Based on <a href="https://www.manfaton.com" target="_blank" rel="noopener">manfaton.com</a> design</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
