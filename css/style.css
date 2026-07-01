@@ -776,7 +776,17 @@ body.nav-open { overflow: hidden; }
   box-shadow: var(--shadow);
 }
 .checklist-item:hover { box-shadow: var(--shadow-hover); }
-.checklist-item input[type="checkbox"] { display: none; }
+.checklist-item input[type="checkbox"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
 .checkmark {
   width: 22px;
   height: 22px;
@@ -1097,6 +1107,78 @@ body.nav-open { overflow: hidden; }
 .animate-in {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* ---------- Skip Link ---------- */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  z-index: 10000;
+  background: var(--color-primary);
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+  font-family: var(--font-nav);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: top 0.2s ease;
+}
+.skip-link:focus {
+  top: 0;
+  color: #fff;
+}
+
+/* ---------- Back to Top ---------- */
+.back-to-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 900;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--color-gradient);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 16px rgba(4, 0, 55, 0.15);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all var(--transition);
+}
+.back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.back-to-top:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(4, 0, 55, 0.25);
+}
+.back-to-top:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* ---------- Focus Visible ---------- */
+.checklist-item input[type="checkbox"]:focus-visible ~ .checkmark {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+.mobile-toggle:focus-visible,
+.faq-question:focus-visible,
+.timeline-header:focus-visible,
+.tab-btn:focus-visible,
+.copy-btn:focus-visible,
+.lang-btn:focus-visible,
+.btn:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
 }
 
 /* ---------- Responsive ---------- */

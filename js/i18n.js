@@ -1,3 +1,11 @@
+function safeGetStorage(key) {
+  try { return localStorage.getItem(key); } catch (e) { return null; }
+}
+
+function safeSetStorage(key, value) {
+  try { localStorage.setItem(key, value); } catch (e) { /* noop */ }
+}
+
 const translations = {
   zh: {
     // Nav
@@ -248,7 +256,10 @@ const translations = {
     footer_credit: '萬化筒 Manfaton',
     footer_credit2: 'AIC93 人機協作創作團隊',
     copy_btn: '複製',
-    copied_btn: '已複製'
+    copied_btn: '已複製',
+    toggle_expand: '+',
+    toggle_collapse: '−',
+    checklist_confirm: '確定要重設清單嗎？所有勾選將被清除。'
   },
   en: {
     // Nav
@@ -499,20 +510,23 @@ const translations = {
     footer_credit: 'Manfaton',
     footer_credit2: 'AIC93 Human-AI Creative Team',
     copy_btn: 'Copy',
-    copied_btn: 'Copied'
+    copied_btn: 'Copied',
+    toggle_expand: '+',
+    toggle_collapse: '−',
+    checklist_confirm: 'Are you sure you want to reset the checklist? All progress will be cleared.'
   }
 };
 
-let currentLang = localStorage.getItem('wp-sop-lang') || detectLang();
+let currentLang = safeGetStorage('wp-sop-lang') || detectLang();
 
 function detectLang() {
-  const browserLang = navigator.language || navigator.userLanguage;
+  const browserLang = navigator.language || 'en';
   return browserLang.startsWith('zh') ? 'zh' : 'en';
 }
 
 function switchLang(lang) {
   currentLang = lang;
-  localStorage.setItem('wp-sop-lang', lang);
+  safeSetStorage('wp-sop-lang', lang);
   document.documentElement.lang = lang === 'zh' ? 'zh-TW' : 'en';
 
   document.querySelectorAll('[data-i18n]').forEach(el => {
