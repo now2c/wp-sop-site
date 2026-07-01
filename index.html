@@ -5,12 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AI 輔助 WordPress 全端開發 SOP</title>
   <meta name="description" content="AI 輔助 WordPress 全端建站標準作業流程 — 七大階段從探索到交付">
+  <meta property="og:title" content="AI 輔助 WordPress 全端開發 SOP">
+  <meta property="og:description" content="AI 輔助 WordPress 全端建站標準作業流程 — 七大階段從探索到交付，以 Kadence 主題與 Gutenberg 區塊為核心">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AI 輔助 WordPress 全端開發 SOP">
+  <meta name="twitter:description" content="七大階段從探索到交付，以 Kadence 主題與 Gutenberg 區塊為核心的完整開發流程">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect rx='20' width='100' height='100' fill='%23E21E51'/><text x='50' y='72' font-size='55' font-weight='bold' text-anchor='middle' fill='white' font-family='sans-serif'>W</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Noto+Sans+HK:wght@400;500;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
+
+  <a href="#overview" class="skip-link">Skip to content</a>
 
   <!-- Header -->
   <header id="masthead" class="site-header">
@@ -42,15 +53,9 @@
   </header>
 
   <!-- Mobile Nav Overlay -->
-  <div class="mobile-nav-overlay" id="mobileNavOverlay">
-    <nav class="mobile-nav">
-      <ul>
-        <li><a href="#overview" data-i18n="nav_overview">流程概覽</a></li>
-        <li><a href="#timeline" data-i18n="nav_timeline">七大階段</a></li>
-        <li><a href="#techstack" data-i18n="nav_techstack">技術架構</a></li>
-        <li><a href="#codestyle" data-i18n="nav_codestyle">編碼風格</a></li>
-        <li><a href="#faq" data-i18n="nav_faq">常見問題</a></li>
-      </ul>
+  <div class="mobile-nav-overlay" id="mobileNavOverlay" role="dialog" aria-modal="true" aria-label="Navigation menu">
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <ul></ul>
     </nav>
   </div>
 
@@ -150,7 +155,7 @@
                 <h3 data-i18n="phase1_name">專案啟動與策略</h3>
                 <p class="timeline-brief" data-i18n="phase1_tagline">Discovery & Strategy</p>
               </div>
-              <span class="timeline-toggle">+</span>
+              <span class="timeline-toggle" aria-hidden="true">+</span>
             </button>
             <div class="timeline-detail">
               <div class="detail-grid">
@@ -214,7 +219,7 @@
                 <h3 data-i18n="phase2_name">規劃與網站地圖</h3>
                 <p class="timeline-brief" data-i18n="phase2_tagline">Planning & Architecture</p>
               </div>
-              <span class="timeline-toggle">+</span>
+              <span class="timeline-toggle" aria-hidden="true">+</span>
             </button>
             <div class="timeline-detail">
               <div class="detail-grid">
@@ -274,7 +279,7 @@
                 <h3 data-i18n="phase3_name">視覺設計與技術選型</h3>
                 <p class="timeline-brief" data-i18n="phase3_tagline">Visual & Tech</p>
               </div>
-              <span class="timeline-toggle">+</span>
+              <span class="timeline-toggle" aria-hidden="true">+</span>
             </button>
             <div class="timeline-detail">
               <div class="detail-grid">
@@ -346,7 +351,7 @@
                 <h3 data-i18n="phase4_name">內容策略</h3>
                 <p class="timeline-brief" data-i18n="phase4_tagline">Content Strategy</p>
               </div>
-              <span class="timeline-toggle">+</span>
+              <span class="timeline-toggle" aria-hidden="true">+</span>
             </button>
             <div class="timeline-detail">
               <div class="detail-grid">
@@ -402,7 +407,7 @@
                 <h3 data-i18n="phase5_name">開發與頁面建置</h3>
                 <p class="timeline-brief" data-i18n="phase5_tagline">Development</p>
               </div>
-              <span class="timeline-toggle">+</span>
+              <span class="timeline-toggle" aria-hidden="true">+</span>
             </button>
             <div class="timeline-detail">
               <div class="detail-grid">
@@ -465,7 +470,7 @@
                 <h3 data-i18n="phase6_name">審查與測試</h3>
                 <p class="timeline-brief" data-i18n="phase6_tagline">Review & QA</p>
               </div>
-              <span class="timeline-toggle">+</span>
+              <span class="timeline-toggle" aria-hidden="true">+</span>
             </button>
             <div class="timeline-detail">
               <div class="detail-grid">
@@ -524,7 +529,7 @@ Review 結束。請將上述所有意見整理成一份「修改清單」，分�
                 <h3 data-i18n="phase7_name">移交與結案</h3>
                 <p class="timeline-brief" data-i18n="phase7_tagline">Handover</p>
               </div>
-              <span class="timeline-toggle">+</span>
+              <span class="timeline-toggle" aria-hidden="true">+</span>
             </button>
             <div class="timeline-detail">
               <div class="detail-grid">
@@ -635,13 +640,13 @@ Review 結束。請將上述所有意見整理成一份「修改清單」，分�
       <p class="section-desc" data-i18n="codestyle_desc">遵循 WordPress 編碼標準，確保程式碼品質與一致性</p>
 
       <div class="code-tabs">
-        <div class="tab-buttons">
-          <button class="tab-btn active" data-tab="php">PHP</button>
-          <button class="tab-btn" data-tab="js">JavaScript</button>
-          <button class="tab-btn" data-tab="css">CSS</button>
+        <div class="tab-buttons" role="tablist" aria-label="Code style examples">
+          <button class="tab-btn active" data-tab="php" role="tab" aria-selected="true" aria-controls="tab-php" id="tab-btn-php" tabindex="0">PHP</button>
+          <button class="tab-btn" data-tab="js" role="tab" aria-selected="false" aria-controls="tab-js" id="tab-btn-js" tabindex="-1">JavaScript</button>
+          <button class="tab-btn" data-tab="css" role="tab" aria-selected="false" aria-controls="tab-css" id="tab-btn-css" tabindex="-1">CSS</button>
         </div>
 
-        <div class="tab-panel active" id="tab-php">
+        <div class="tab-panel active" id="tab-php" role="tabpanel" aria-labelledby="tab-btn-php" tabindex="0">
           <div class="code-rules">
             <div class="rule-item">
               <span class="rule-icon">&#x1F4CC;</span>
@@ -686,7 +691,7 @@ function manfaton_get_hero_content( $post_id ) {
 }</code></pre>
         </div>
 
-        <div class="tab-panel" id="tab-js">
+        <div class="tab-panel" id="tab-js" role="tabpanel" aria-labelledby="tab-btn-js" tabindex="0">
           <div class="code-rules">
             <div class="rule-item">
               <span class="rule-icon">&#x26A1;</span>
@@ -732,7 +737,7 @@ const MyComponent = ({ title }) => {
 };</code></pre>
         </div>
 
-        <div class="tab-panel" id="tab-css">
+        <div class="tab-panel" id="tab-css" role="tabpanel" aria-labelledby="tab-btn-css" tabindex="0">
           <div class="code-rules">
             <div class="rule-item">
               <span class="rule-icon">&#x1F3AF;</span>
@@ -892,51 +897,51 @@ Constraints: 必須包含主圖、服務網格、客戶評價、行動呼籲</co
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">
             <span data-i18n="faq_q1">什麼是 WordPress 全端開發 SOP？</span>
-            <span class="faq-toggle">+</span>
+            <span class="faq-toggle" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer"><p data-i18n="faq_a1"></p></div>
+          <div class="faq-answer"><p data-i18n="faq_a1">這是一套以 AI 輔助的 WordPress 全端開發標準作業流程，涵蓋從探索策略到交付上線的七大階段。以 Kadence 主題和 Gutenberg 區塊編輯器為核心技術棧。</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">
             <span data-i18n="faq_q2">這個 SOP 適合什麼類型的專案？</span>
-            <span class="faq-toggle">+</span>
+            <span class="faq-toggle" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer"><p data-i18n="faq_a2"></p></div>
+          <div class="faq-answer"><p data-i18n="faq_a2">適用於企業形象網站、電子商務網站、部落格等各類 WordPress 網站開發專案。特別適合需要 AI 輔助開發流程的團隊。</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">
             <span data-i18n="faq_q3">為什麼選擇 Kadence 主題？</span>
-            <span class="faq-toggle">+</span>
+            <span class="faq-toggle" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer"><p data-i18n="faq_a3"></p></div>
+          <div class="faq-answer"><p data-i18n="faq_a3">Kadence 是輕量高效能的 WordPress 主題，完美整合 Gutenberg 區塊編輯器，提供豐富的自訂選項和優異的載入速度。</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">
             <span data-i18n="faq_q4">AI 在開發流程中扮演什麼角色？</span>
-            <span class="faq-toggle">+</span>
+            <span class="faq-toggle" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer"><p data-i18n="faq_a4"></p></div>
+          <div class="faq-answer"><p data-i18n="faq_a4">AI 擔任資深專案經理和技術助理的角色，協助分析需求、生成架構、撰寫程式碼、審查品質，並在各階段維護情境文件以確保一致性。</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">
             <span data-i18n="faq_q5">什麼是「拒絕單純的複製貼上」？</span>
-            <span class="faq-toggle">+</span>
+            <span class="faq-toggle" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer"><p data-i18n="faq_a5"></p></div>
+          <div class="faq-answer"><p data-i18n="faq_a5">這是我們的核心理念。AI 不只是用來生成文案的工具，而是你的資深 PM 和技術助理。每次使用 AI 產出的內容都應該經過理解、適應和優化，而非盲目複製。這樣才能確保產出品質，並讓 AI 真正融入你的開發流程。</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">
             <span data-i18n="faq_q6">什麼是萬化筒？</span>
-            <span class="faq-toggle">+</span>
+            <span class="faq-toggle" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer"><p data-i18n="faq_a6"></p></div>
+          <div class="faq-answer"><p data-i18n="faq_a6">萬化筒（Manfaton）是一家專業服務公司，致力於幫助中小企業、組織和個人在網上建立品牌和行銷。我們提供全方位的線上營運服務，包括網站建設、線上行銷和營運優化。我們的使命：讓每個人都能在互聯網上展現自己的價值。</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">
             <span data-i18n="faq_q7">什麼是 AIC93 人機協作創作團隊？</span>
-            <span class="faq-toggle">+</span>
+            <span class="faq-toggle" aria-hidden="true">+</span>
           </button>
-          <div class="faq-answer"><p data-i18n="faq_a7"></p></div>
+          <div class="faq-answer"><p data-i18n="faq_a7">AIC93 是一個專注於人機協作創作的團隊，探索如何將 AI 技術有效融入創意和開發工作流程中。我們相信 AI 應該是人類創造力的放大器，而非替代品。</p></div>
         </div>
       </div>
     </div>
@@ -954,18 +959,38 @@ Constraints: 必須包含主圖、服務網格、客戶評價、行動呼籲</co
         <span class="credit-sep">×</span>
         <span data-i18n="footer_credit2">AIC93 人機協作創作團隊</span>
       </div>
-      <div class="footer-nav">
-        <a href="#overview" data-i18n="nav_overview">流程概覽</a>
-        <a href="#timeline" data-i18n="nav_timeline">七大階段</a>
-        <a href="#techstack" data-i18n="nav_techstack">技術架構</a>
-        <a href="#codestyle" data-i18n="nav_codestyle">編碼風格</a>
-        <a href="#faq" data-i18n="nav_faq">常見問題</a>
-      </div>
+      <nav class="footer-nav" aria-label="Footer navigation"></nav>
       <div class="footer-copy">
         <p>Based on <a href="https://www.manfaton.com" target="_blank" rel="noopener">manfaton.com</a> design</p>
       </div>
     </div>
   </footer>
+
+  <noscript>
+    <div style="background:#fff3cd;color:#856404;padding:1rem;text-align:center;font-size:0.9rem;">
+      This site works best with JavaScript enabled. Some interactive features may not function.
+    </div>
+  </noscript>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 12 10 7 15 12"/></svg>
+  </button>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type":"Question","name":"什麼是 WordPress 全端開發 SOP？","acceptedAnswer":{"@type":"Answer","text":"這是一套以 AI 輔助的 WordPress 全端開發標準作業流程，涵蓋從探索策略到交付上線的七大階段。以 Kadence 主題和 Gutenberg 區塊編輯器為核心技術棧。"}},
+      {"@type":"Question","name":"這個 SOP 適合什麼類型的專案？","acceptedAnswer":{"@type":"Answer","text":"適用於企業形象網站、電子商務網站、部落格等各類 WordPress 網站開發專案。特別適合需要 AI 輔助開發流程的團隊。"}},
+      {"@type":"Question","name":"為什麼選擇 Kadence 主題？","acceptedAnswer":{"@type":"Answer","text":"Kadence 是輕量高效能的 WordPress 主題，完美整合 Gutenberg 區塊編輯器，提供豐富的自訂選項和優異的載入速度。"}},
+      {"@type":"Question","name":"AI 在開發流程中扮演什麼角色？","acceptedAnswer":{"@type":"Answer","text":"AI 擔任資深專案經理和技術助理的角色，協助分析需求、生成架構、撰寫程式碼、審查品質，並在各階段維護情境文件以確保一致性。"}},
+      {"@type":"Question","name":"什麼是「拒絕單純的複製貼上」？","acceptedAnswer":{"@type":"Answer","text":"這是我們的核心理念。AI 不只是用來生成文案的工具，而是你的資深 PM 和技術助理。每次使用 AI 產出的內容都應該經過理解、適應和優化，而非盲目複製。"}},
+      {"@type":"Question","name":"什麼是萬化筒？","acceptedAnswer":{"@type":"Answer","text":"萬化筒（Manfaton）是一家專業服務公司，致力於幫助中小企業、組織和個人在網上建立品牌和行銷。"}},
+      {"@type":"Question","name":"什麼是 AIC93 人機協作創作團隊？","acceptedAnswer":{"@type":"Answer","text":"AIC93 是一個專注於人機協作創作的團隊，探索如何將 AI 技術有效融入創意和開發工作流程中。"}}
+    ]
+  }
+  </script>
 
   <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
